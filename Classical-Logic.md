@@ -39,8 +39,6 @@ with identity
 without quantifiers
 
 ```math
-(As)  ?
-
 (&I)  A     B
       -------
        A & B
@@ -73,6 +71,10 @@ without quantifiers
      -----------
           B
 
+(⊥E)      ⊥
+         ----
+          A
+
 (¬I)      A
          ---
          ...
@@ -81,11 +83,42 @@ without quantifiers
        -------
          ¬A
 
+(¬E)   A    ¬A
+      ---------
+          ⊥
+
 (DNE)    ¬¬A
         ------
           A
 ```
 
+with quantifiers
+
+```math
+(∀I)     y
+        ---
+        ...
+        ---
+        A(y)
+    -----------
+      ∀y.A(y)
+
+(∀E)  ∀y.A(y)
+      -------
+        A(t)
+
+(∃I)    A(t)
+      --------
+       ∃t.A(t)
+
+(∃E)                 A(y)
+                     ----
+                     ...
+                     ----
+        ∃x.A(x)       B
+       -------------------
+                B
+```
 
 ## Reference
 
