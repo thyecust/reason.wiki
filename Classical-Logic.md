@@ -34,7 +34,7 @@ with identity
 
 ## Natural Deduction
 
-[No source]
+[G35]
 
 without quantifiers
 
@@ -112,17 +112,19 @@ with quantifiers
                 B
 ```
 
-Question: what about DNE?
+Question: what about DNE? In [G35], above rules are called NJ, an intuitionistic logic. See [G35] 5.3 "The 'law of the excluded middle' and the calculus NK".
 
-```
-(DNE)    ¬¬A
-        ------
-          A
-```
+> From the calculus NJ we obtain a complete classical calculus NK by 
+including the ‘law of the excluded middle’ (_tertium non datur_), i.e.: In addition to the assumption formulae we now also allow ‘basic formulae’ of the form A ∨ ¬A, where A stands for any arbitrary formula.
+
+> We have thus granted to the law of the excluded middle, in a purely 
+external way, a special position, and we have done this because we considered that formulation the ‘most natural’. It would be perfectly feasible to  introduce a new inference figure schema, say (DNE) (a schema analogous to the one formed by Hilbert and Heyting), in place of the basic formula schema A ∨ ¬A. However, such a schema still falls outside the framework of the NJ-inference figures, because it represents a new elimination of the negation whose admissibility does not follow at all from our method of introducing the ¬-symbol by the (¬I). 
+
 
 ## Reference
 
 * [SEP] https://plato.stanford.edu/entries/logic-classical/
+* [G35] Gerhard Gentzen. Investigations into Logical Deduction. 1935
 
 
 ## See Also
