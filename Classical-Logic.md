@@ -63,6 +63,8 @@ without quantifiers
 
 (→I)    A
        ---
+       ...
+       ---
         B
      -------
       A → B
