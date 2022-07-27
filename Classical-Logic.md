@@ -1,5 +1,7 @@
 ## Deduction
 
+[SEP]
+
 without quantifiers
 
 ```math
@@ -29,6 +31,48 @@ with identity
 (=I)  Γ ⊢ t=t, where t is any closed term.
 (=E)  For any closed terms t1 and t2, if Γ1 ⊢ t1=t2 and Γ2 ⊢ θ, then Γ1,Γ2 ⊢ θ′, where θ′ is obtained from θ by replacing one or more occurances of t1 with t2. 
 ```
+
+## Natural Deduction
+
+[No source]
+
+without quantifiers
+
+```math
+(As)  ?
+
+(&I)  A     B
+      -------
+       A & B
+
+(&E)  A & B       A & B
+      -----      ------
+        A           B
+
+(∨I)     A          B
+      -------    -------
+       A ∨ B       A ∨ B
+
+(∨E)           A     B                
+              ----  ----
+       A ∨ B   C     C
+       ------------------
+             C
+
+(→I)    A
+       ---
+        B
+     -------
+      A → B
+
+(→E)  A   A → B
+     -----------
+          B
+
+(¬I)  ?
+(DNE) ?
+```
+
 
 ## Reference
 
