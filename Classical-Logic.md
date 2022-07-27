@@ -86,10 +86,6 @@ without quantifiers
 (¬E)   A    ¬A
       ---------
           ⊥
-
-(DNE)    ¬¬A
-        ------
-          A
 ```
 
 with quantifiers
@@ -114,6 +110,14 @@ with quantifiers
         ∃x.A(x)       B
        -------------------
                 B
+```
+
+Question: what about DNE?
+
+```
+(DNE)    ¬¬A
+        ------
+          A
 ```
 
 ## Reference
