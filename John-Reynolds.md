@@ -1,3 +1,5 @@
+> John Reynolds just wanted to understand.
+
 ## Intro
 
 John Reynolds (1935-2013) was a pioneer of programming languages research.
