@@ -3,3 +3,7 @@ induction 归纳
 abduction 前推
 
 deduction 演绎
+
+premise 前提
+
+inference 推断
