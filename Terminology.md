@@ -7,3 +7,5 @@ deduction 演绎
 premise 前提
 
 inference 推断
+
+reduction 还原
