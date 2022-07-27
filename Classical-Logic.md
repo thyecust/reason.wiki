@@ -14,6 +14,8 @@ without quantifiers
 (DNE) If Γ ⊢ ¬¬θ, then Γ ⊢ θ.
 ```
 
+
+
 with quantifiers
 
 ```math
@@ -21,6 +23,13 @@ with quantifiers
 (∀I)  For any closed term t, if Γ ⊢ θ(v|t) then Γ ⊢ ∀vθ provided that t is not in Γ or θ. 
 (∃I)  For any closed term t, if Γ ⊢ θ(v|t) then Γ ⊢ ∃vθ. 
 (∃E)  For any closed term t, if Γ1 ⊢ ∃vθ and Γ2,θ(v|t) ⊢ ϕ, then Γ1,Γ2 ⊢ ϕ, provided that t does not occur in ϕ, Γ2 or θ.
+```
+
+with identity
+
+```math
+(=I)  Γ ⊢ t=t, where t is any closed term.
+(=E)  For any closed terms t1 and t2, if Γ1 ⊢ t1=t2 and Γ2 ⊢ θ, then Γ1,Γ2 ⊢ θ′, where θ′ is obtained from θ by replacing one or more occurances of t1 with t2. 
 ```
 
 ## Reference
