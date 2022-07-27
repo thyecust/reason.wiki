@@ -8,11 +8,29 @@ http://www.cs.cmu.edu/~crary/317-f21/schedule.html
 
 ## Local Completeness & Local Soundness
 
-Local soundness: elimination rules are not too strong.
+Local soundness: elimination rules are not too strong. Or we don't get new information.
 
-Local completeness: elimination rules are not too weak.
+```
+D     E
+A     B
+------- &I
+  A&B         ==>R   D
+ ----   &E           A
+   A
+```
 
+Local completeness: elimination rules are not too weak. Or we don't lose information.
 
+```
+   D            D        D
+  A&B   ==>E   A&B      A&B
+              ----&E   ----&E
+                A        B
+                ---------- &I
+                    A&B
+```
+
+Eliminations applied to the result of introductions give rise to computation in the form of a reduction.
 
 ## Curry-Howard Isomorphism
 
