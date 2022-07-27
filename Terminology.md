@@ -9,3 +9,5 @@ premise 前提
 inference 推断
 
 reduction 还原
+
+expansion 扩张
