@@ -14,6 +14,15 @@ without quantifiers
 (DNE) If Γ ⊢ ¬¬θ, then Γ ⊢ θ.
 ```
 
+with quantifiers
+
+```math
+(∀E)  If Γ ⊢ ∀vθ, then Γ ⊢ θ(v|t), for any closed term t.
+(∀I)  For any closed term t, if Γ ⊢ θ(v|t) then Γ ⊢ ∀vθ provided that t is not in Γ or θ. 
+(∃I)  For any closed term t, if Γ ⊢ θ(v|t) then Γ ⊢ ∃vθ. 
+(∃E)  For any closed term t, if Γ1 ⊢ ∃vθ and Γ2,θ(v|t) ⊢ ϕ, then Γ1,Γ2 ⊢ ϕ, provided that t does not occur in ϕ, Γ2 or θ.
+```
+
 ## Reference
 
 * [SEP] https://plato.stanford.edu/entries/logic-classical/
