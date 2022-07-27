@@ -14,8 +14,6 @@ without quantifiers
 (DNE) If Γ ⊢ ¬¬θ, then Γ ⊢ θ.
 ```
 
-
-
 with quantifiers
 
 ```math
@@ -35,3 +33,8 @@ with identity
 ## Reference
 
 * [SEP] https://plato.stanford.edu/entries/logic-classical/
+
+
+## See Also
+
+- [Intuitionistic Logic](https://github.com/thyecust/reason/wiki/Intuitionistic-Logic)
