@@ -95,11 +95,7 @@ without quantifiers
 with quantifiers
 
 ```math
-(∀I)     y
-        ---
-        ...
-        ---
-        A(y)
+(∀I)    A(y)
     -----------
       ∀y.A(y)
 
