@@ -23,7 +23,7 @@ The family `A[X] = {A[X]_s}, s ∈ S` of ASTs of sort `s` is the smallest family
 
 Structural induction: to show `P(a)` holds for every `a ∈ A[X]`, it is enough to show
 
-1. If `x ∈ X_s` then `P_s(x)`
+1. If `x ∈ X_s` then `P_s(x)`.
 2. If `o` is an operator of arity `(s1, s2, ..., sn)s` and if `a1 ∈ A[X]_s1, a2 ∈ A[X]_s2, ..., an ∈ A[X]_sn` and if `P_s1(a1), P_s2(a2), ..., P_sn(an)` then `P_s(o(a1;a2;...;an))`.
 
 ## Substitution
@@ -35,3 +35,8 @@ If `a ∈ A[X,x]_s'` and `b ∈ A[X]_s` then `[b/x]a ∈ A[X]_s'` is the result 
 * `a` is called _target_ of the substitution,
 * `x` is called _subject_ of the substitution.
 
+Substitution is defined by
+
+1. `[b/x]x = b`.
+2. If `x ≠ y` then `[b/x]y = y`.
+3. `[b/x]o(a1;...;an) = o([b/x]a1;...;[b/x]an)`.
