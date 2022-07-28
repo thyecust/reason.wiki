@@ -1,5 +1,11 @@
 # Judgements & Rules
 
+## Abstract Syntax
+
+Abstract syntax tree (AST): nodes are operators that combine several phrases to form another phrase.
+
+Abstract binding tree (ABT): enrich AST with concepts of binding and scope.
+
 # Statics & Dynamics
 
 # Total Functions
