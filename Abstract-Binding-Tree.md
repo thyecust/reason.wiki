@@ -17,3 +17,5 @@ x&#x036F;
 a⃗
 
 <p>a&#x20d0;</p>
+
+<span style="font-family: 'Lucida Console';">foo</span>
