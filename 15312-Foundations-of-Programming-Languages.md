@@ -4,7 +4,7 @@
 
 [Abstract syntax tree](./Abstract-Syntax-Tree) (AST): nodes are operators that combine several phrases to form another phrase.
 
-Abstract binding tree (ABT): enrich AST with concepts of binding and scope.
+[Abstract binding tree](./Abstract-Binding-Tree) (ABT): enrich AST with concepts of binding and scope.
 
 # Statics & Dynamics
 
