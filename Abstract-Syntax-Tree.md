@@ -30,3 +30,8 @@ Structural induction: to show `P(a)` holds for every `a ∈ A[X]`, it is enough 
 
 Substitution gives meaning of variables.
 
+If `a ∈ A[X,x]_s'` and `b ∈ A[X]_s` then `[b/x]a ∈ A[X]_s'` is the result of substituting `b` for every occurence of `x` in `a`. And
+
+* `a` is called _target_ of the substitution,
+* `x` is called _subject_ of the substitution.
+
