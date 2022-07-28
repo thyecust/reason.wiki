@@ -8,4 +8,4 @@ For example, `let x be a1 in a2` has the form `let(a1;x.a2)`.
 
 ## Generalized Arity
 
-An operator of sort `s` with n arguments of _valence_ `v1,...,vn` has generalized arity `(v1,...,vn)s`. A valence `v` has the form `s1,...,sk.s`, which specifies the sort of an argument, and the number of sorts of the variables bound within it.
+An operator of sort `s` with n arguments of _valence_ `v1,...,vn` has generalized arity `(v1,...,vn)s`. A valence `v` has the form `s1,...,sk.s`, which specifies the sort of an argument, and the number and sorts of the variables bound within it.
