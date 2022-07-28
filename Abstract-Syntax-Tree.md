@@ -25,3 +25,8 @@ Structural induction: to show `P(a)` holds for every `a ∈ A[X]`, it is enough 
 
 1. If `x ∈ X_s` then `P_s(x)`
 2. If `o` is an operator of arity `(s1, s2, ..., sn)s` and if `a1 ∈ A[X]_s1, a2 ∈ A[X]_s2, ..., an ∈ A[X]_sn` and if `P_s1(a1), P_s2(a2), ..., P_sn(an)` then `P_s(o(a1;a2;...;an))`.
+
+## Substitution
+
+Substitution gives meaning of variables.
+
