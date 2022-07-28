@@ -40,3 +40,5 @@ Substitution is defined by
 1. `[b/x]x = b`.
 2. If `x ≠ y` then `[b/x]y = y`.
 3. `[b/x]o(a1;...;an) = o([b/x]a1;...;[b/x]an)`.
+
+Substitution is well-defined. In other words, if `a ∈ A[X,x]` then for every `b ∈ A[X]` there exists a unique `c ∈ A[X]` such that `[b/x]a = c`. You can prove it by structural induction.
