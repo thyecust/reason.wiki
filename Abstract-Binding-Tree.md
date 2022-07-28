@@ -11,3 +11,9 @@ For example, `let x be a1 in a2` has the form `let(a1;x.a2)`.
 An operator of sort `s` with n arguments of _valence_ `v1,...,vn` has generalized arity `(v1,...,vn)s`. A valence `v` has the form `s1,...,sk.s`, which specifies the sort of an argument, and the number and sorts of the variables bound within it.
 
 To give a well-formed definition of ABT, we need _fresh renaming_. Fresh renamings are bijections between sequences of variables. We write `ρ^(a)` (rho hat of a) for the result of replacing each occurence of `xi` in `a` by `ρ(xi)`, its fresh counterpart.
+
+x&#x036F;
+
+a⃗
+
+a&#x20d7;
