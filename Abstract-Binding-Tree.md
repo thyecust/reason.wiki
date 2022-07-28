@@ -5,3 +5,7 @@ Abstract bing tree (ABT) enriches AST with "the means to introduce new variables
 ABT allows an operator to bind any finite number of variables in each argument. An argument to an operator is called an _abstractor_, and has the form `x1,...,xk.a`. The sequence of variables `x1,...,xk` are bound with the ABT `a`.
 
 For example, `let x be a1 in a2` has the form `let(a1;x.a2)`.
+
+## Generalized Arity
+
+An operator of sort `s` with n arguments of _valence_ `v1,...,vn` has generalized arity `(v1,...,vn)s`. A valence `v` has the form `s1,...,sk.s`, which specifies the sort of an argument, and the number of sorts of the variables bound within it.
