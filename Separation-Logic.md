@@ -73,3 +73,12 @@ Rule of Consequence  P'→P {P}C{Q} Q→Q'
                      -----------------
                         {P'} C {Q'}
 ```
+
+## Papers
+
+- Peter O'Hearn, John Reynolds, Hongseok Yang. [Local Reasoning about Programs that Alter Data Structures](http://www0.cs.ucl.ac.uk/staff/p.ohearn/papers/localreasoning.pdf). CSL01
+- John Reynolds. [Separation Logic: A Logic for Shared Mutable Data Structures](https://www.cs.cmu.edu/~jcr/seplogic.pdf). LICS02
+- Peter W. O'Hearn, Hongseok Yang, and John C. Reynolds. Separation and information hiding. POPL04
+- Peter O'Hearn. [A Primer on Separation Logic](http://www0.cs.ucl.ac.uk/staff/p.ohearn/papers/Marktoberdorf11LectureNotes.pdf). Software Safety and Security; Tools for Analysis and Verification. NATO Science for
+Peace and Security Series, vol 33, pp286-318, 2012
+
