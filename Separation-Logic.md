@@ -6,7 +6,7 @@ Store : Variable → Int
 Heap : Nat → Int 
 ```
 
-We use `h#h'` for `dom(h) ∩ dom(h') ≠ ∅`.
+We use `h#h'` for `dom(h) ∩ dom(h') = ∅`.
 
 We use `h•h'` for union with disjoint domains.
 
@@ -22,13 +22,14 @@ We have integer expressions E and boolean expressions B, heap-independent.
 Assertions
 
 ```
-s, h ⊢ false never
-s, h ⊢ emp   iff h=[]
-s, h ⊢ B     iff [B]s = true
-s, h ⊢ E ↦ F iff {[E]s} = dom(h) and h([E]s)=[F]s
-s, h ⊢ P → Q iff if s, h ⊢ P then s, h ⊢ Q
-s, h ⊢ ∀x.P  iff ∀v∈Int. [s|x↦v], h ⊢ P
-s, h ⊢ P ∗ Q iff ∃h0, h1. h0#h1, h0 ∗ h1 = h, s, h0 ⊢ P and s, h1 ⊢ Q
+s, h ⊢ false  never
+s, h ⊢ emp    iff h=[]
+s, h ⊢ B      iff [B]s = true
+s, h ⊢ E ↦ F  iff {[E]s} = dom(h) and h([E]s)=[F]s
+s, h ⊢ P → Q  iff if s, h ⊢ P then s, h ⊢ Q
+s, h ⊢ ∀x.P   iff ∀v∈Int. [s|x↦v], h ⊢ P
+s, h ⊢ P ∗ Q  iff ∃h0, h1. h0#h1, h0•h1 = h, s, h0 ⊢ P and s, h1 ⊢ Q
+s, h ⊢ P −∗ Q iff ∀h'. if h'#h and s,h' ⊢ P then s, h•h' |= Q
 
 ```
 
