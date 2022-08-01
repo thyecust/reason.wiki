@@ -44,3 +44,12 @@ E ≐ F               = (E = F) ∧ emp
 E ↦ -               = ∃y. E ↦ y
 ```
 
+Small Axioms
+
+```
+{E ↦ -}         [E] := F               {E ↦ F}
+{E ↦ -}         free(E)                {emp}
+{x ≐ m}         x := cons(E1, ..., Ek) {x ↦ E1[m/x], ..., Ek[m/x] }
+{x ≐ n}         x := E                 {x ≐ (E[n/x])}
+{E ↦ n ∧ x = m} x := [E]               {x = n ∧ E[m/x] ↦ n}
+```
