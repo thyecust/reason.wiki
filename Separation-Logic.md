@@ -68,7 +68,8 @@ Auxiliary Variable Elimination     {P} C {Q}
 Variable Substitution              {P} C {Q}                       {x1, ..., xk} ⊇ Free(P, C, Q), and
                                  -------------------------------   xi ∈ Modifies(C) implies Ei is a variable not free in any other Ej
                                  ({P } C {Q})[E1/x1, ..., Ek/xk]
-Rule of Consequence
-P ′ ⇒ P {P } C {Q} Q ⇒ Q′
-{P ′} C {Q′}
+
+Rule of Consequence  P'→P {P}C{Q} Q→Q'
+                     -----------------
+                        {P'} C {Q'}
 ```
